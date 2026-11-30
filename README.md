@@ -1,7 +1,5 @@
 # CyberPlan-Recovery
 
-*Research release candidate v0.2.0rc1 · developed under the internal name HadofaX Sentinel.*
-
 CyberPlan-Recovery is a deterministic Python research framework for studying symbolic planning, execution reliability, and recovery in **simulated** cybersecurity incident response. It keeps authoritative simulator state separate from three-valued agent observations, models independent human and administrator authority, and records every experiment as replayable evidence.
 
 The release candidate includes deterministic STRIPS BFS (P1), actual HTN decomposition (P2), full replanning (P3), dependency-aware local repair (P4), S1–S8 scenarios, T0–T6 simulated outcomes, AB0–AB5 ablations, offline plan import, trace-derived metrics, independent verification, and publication-oriented figures. It performs no real cybersecurity operation and uses no network service or LLM API.
