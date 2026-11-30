@@ -90,8 +90,6 @@ The independent verifier reproduced all 50 primary metric records from 460 store
 
 ![Scenario performance heatmap](visualizations/08-scenario-performance-heatmap.png)
 
-![Recorded before-and-after local repair](visualizations/11-before-after-plan-repair.png)
-
 P3 and P4 have equal task success, repair success, cost overhead, and PGS on these fixtures. P4 changed fewer remaining-scope step identities and used less measured computation in this environment, but deterministic fixtures and environment-dependent timing do not establish general algorithm superiority.
 
 ## Scientific limitations
