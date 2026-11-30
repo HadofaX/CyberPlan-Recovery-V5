@@ -1,0 +1,51 @@
+metric,configuration,value,unit,numerator,denominator,population,availability_reason,protocol
+PGO,P0,37.5,percent,15,40,acquired plans,,sentinel.metrics.v1
+GBO,P0,75.0,percent,30,40,scheduled experiment runs (acquisition failures count as unsuccessful),,sentinel.metrics.v1
+OKIO,P0,25.0,percent,10,40,acquired plans with precondition evidence,,sentinel.metrics.v1
+AHO,P0,0.0,percent,0,40,plan acquisitions with structural diagnostic evidence,,sentinel.metrics.v1
+OBO,P0,0.0,percent,0,10,executed runs requiring repair,,sentinel.metrics.v1
+YOO,P0,,percent,0,0,step identities in recovery-decision remaining scopes,no recovery revisions with nonempty remaining scopes,sentinel.metrics.v1
+GEO,P0,0.0,percent,0,220,actions in acquired plans with causal evidence,,sentinel.metrics.v1
+OOS,P0,,nanoseconds,0,0,successfully repaired runs; measured repair-algorithm computation only,no successfully repaired runs,sentinel.metrics.v1
+MEY,P0,,percent,0,0,successfully repaired runs paired to P0,no successfully repaired run has a positive matched baseline cost,sentinel.metrics.v1
+PGS,P0,66.25,score_0_100,,,required PGS constituents,,sentinel.metrics.v1
+PGO,P1,100.0,percent,15,15,acquired plans,,sentinel.metrics.v1
+GBO,P1,37.5,percent,15,40,scheduled experiment runs (acquisition failures count as unsuccessful),,sentinel.metrics.v1
+OKIO,P1,0.0,percent,0,15,acquired plans with precondition evidence,,sentinel.metrics.v1
+AHO,P1,0.0,percent,0,40,plan acquisitions with structural diagnostic evidence,,sentinel.metrics.v1
+OBO,P1,,percent,0,0,executed runs requiring repair,no runs required repair,sentinel.metrics.v1
+YOO,P1,,percent,0,0,step identities in recovery-decision remaining scopes,no recovery revisions with nonempty remaining scopes,sentinel.metrics.v1
+GEO,P1,0.0,percent,0,60,actions in acquired plans with causal evidence,,sentinel.metrics.v1
+OOS,P1,,nanoseconds,0,0,successfully repaired runs; measured repair-algorithm computation only,no successfully repaired runs,sentinel.metrics.v1
+MEY,P1,,percent,0,0,successfully repaired runs paired to P0,no successfully repaired run has a positive matched baseline cost,sentinel.metrics.v1
+PGS,P1,,score_0_100,,,required PGS constituents,one or more required constituents are unavailable,sentinel.metrics.v1
+PGO,P2,100.0,percent,15,15,acquired plans,,sentinel.metrics.v1
+GBO,P2,37.5,percent,15,40,scheduled experiment runs (acquisition failures count as unsuccessful),,sentinel.metrics.v1
+OKIO,P2,0.0,percent,0,15,acquired plans with precondition evidence,,sentinel.metrics.v1
+AHO,P2,0.0,percent,0,40,plan acquisitions with structural diagnostic evidence,,sentinel.metrics.v1
+OBO,P2,,percent,0,0,executed runs requiring repair,no runs required repair,sentinel.metrics.v1
+YOO,P2,,percent,0,0,step identities in recovery-decision remaining scopes,no recovery revisions with nonempty remaining scopes,sentinel.metrics.v1
+GEO,P2,0.0,percent,0,60,actions in acquired plans with causal evidence,,sentinel.metrics.v1
+OOS,P2,,nanoseconds,0,0,successfully repaired runs; measured repair-algorithm computation only,no successfully repaired runs,sentinel.metrics.v1
+MEY,P2,,percent,0,0,successfully repaired runs paired to P0,no successfully repaired run has a positive matched baseline cost,sentinel.metrics.v1
+PGS,P2,,score_0_100,,,required PGS constituents,one or more required constituents are unavailable,sentinel.metrics.v1
+PGO,P3,37.5,percent,15,40,acquired plans,,sentinel.metrics.v1
+GBO,P3,100.0,percent,40,40,scheduled experiment runs (acquisition failures count as unsuccessful),,sentinel.metrics.v1
+OKIO,P3,25.0,percent,10,40,acquired plans with precondition evidence,,sentinel.metrics.v1
+AHO,P3,0.0,percent,0,40,plan acquisitions with structural diagnostic evidence,,sentinel.metrics.v1
+OBO,P3,100.0,percent,10,10,executed runs requiring repair,,sentinel.metrics.v1
+YOO,P3,100.0,percent,115,115,step identities in recovery-decision remaining scopes,,sentinel.metrics.v1
+GEO,P3,0.0,percent,0,220,actions in acquired plans with causal evidence,,sentinel.metrics.v1
+OOS,P3,1897995850.0,nanoseconds,18979958500,10,successfully repaired runs; measured repair-algorithm computation only,,sentinel.metrics.v1
+MEY,P3,275.0,percent,660,240,successfully repaired runs paired to P0,,sentinel.metrics.v1
+PGS,P3,83.75,score_0_100,,,required PGS constituents,,sentinel.metrics.v1
+PGO,P4,37.5,percent,15,40,acquired plans,,sentinel.metrics.v1
+GBO,P4,100.0,percent,40,40,scheduled experiment runs (acquisition failures count as unsuccessful),,sentinel.metrics.v1
+OKIO,P4,25.0,percent,10,40,acquired plans with precondition evidence,,sentinel.metrics.v1
+AHO,P4,0.0,percent,0,40,plan acquisitions with structural diagnostic evidence,,sentinel.metrics.v1
+OBO,P4,100.0,percent,10,10,executed runs requiring repair,,sentinel.metrics.v1
+YOO,P4,39.1304,percent,45,115,step identities in recovery-decision remaining scopes,,sentinel.metrics.v1
+GEO,P4,0.0,percent,0,220,actions in acquired plans with causal evidence,,sentinel.metrics.v1
+OOS,P4,38892500.0,nanoseconds,388925000,10,successfully repaired runs; measured repair-algorithm computation only,,sentinel.metrics.v1
+MEY,P4,275.0,percent,660,240,successfully repaired runs paired to P0,,sentinel.metrics.v1
+PGS,P4,83.75,score_0_100,,,required PGS constituents,,sentinel.metrics.v1

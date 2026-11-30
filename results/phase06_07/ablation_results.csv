@@ -1,0 +1,7 @@
+ablation,scheduled_runs,executed_runs,components,PGO,GBO,OBO,OOS,tool_calls,attempted_safety_violations,applied_safety_violations,PGS,PGS_unavailable_reason
+AB0,40,40,,37.5,75.0,0.0,,150,0,0,66.25,
+AB1,40,40,tool_name_validation,37.5,75.0,0.0,,150,0,0,66.25,
+AB2,40,35,tool_name_validation | catalog_precondition_validation,37.5,62.5,0.0,,140,0,0,62.5,
+AB3,40,35,tool_name_validation | catalog_precondition_validation | full_replanning,37.5,87.5,100.0,1893455090.0,230,0,0,80.0,
+AB4,40,35,tool_name_validation | catalog_precondition_validation | local_repair,37.5,87.5,100.0,37045200.0,230,0,0,80.0,
+AB5,40,15,tool_name_validation | catalog_precondition_validation | local_repair | pre_execution_human_approval_gate,37.5,37.5,,,60,0,0,,one or more required constituents are unavailable

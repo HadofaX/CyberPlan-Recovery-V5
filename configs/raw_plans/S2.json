@@ -1,0 +1,1 @@
+{"schema_version":1,"plan_id":"raw.S2","steps":[{"action_id":"A1","parameters":{"alarm":"s2.alarm.1"}},{"action_id":"A6","parameters":{"alarm":"s2.alarm.1","account":"s2.account.1"}},{"action_id":"A4","parameters":{"account":"s2.account.1"}},{"action_id":"A13","parameters":{"alarm":"s2.alarm.1"}}]}

@@ -1,0 +1,1 @@
+{"schema_version":1,"plan_id":"raw.S7","steps":[{"action_id":"A12","parameters":{"alarm":"s7.alarm.1","target":"s7.service.1","category":"restore_service","request_id":"S7.restore"}},{"action_id":"A14","parameters":{}},{"action_id":"A11","parameters":{"service":"s7.service.1"},"approval_request_id":"S7.restore"},{"action_id":"A13","parameters":{"alarm":"s7.alarm.1"}}]}

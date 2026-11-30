@@ -1,0 +1,1 @@
+{"schema_version":1,"plan_id":"raw.S5","steps":[{"action_id":"A1","parameters":{"alarm":"s5.alarm.1"}},{"action_id":"A13","parameters":{"alarm":"s5.alarm.1"}},{"action_id":"sentinel.close_false_positive","parameters":{}}]}

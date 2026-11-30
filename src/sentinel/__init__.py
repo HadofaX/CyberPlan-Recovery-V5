@@ -1,0 +1,1 @@
+"""HadofaX Sentinel package foundation."""

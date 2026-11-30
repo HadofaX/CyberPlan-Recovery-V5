@@ -1,0 +1,42 @@
+# Python environments, caches, and build products
+/.venv/
+/.release-venv/
+__pycache__/
+.pytest_cache/
+.ruff_cache/
+*.py[cod]
+*.egg-info/
+/build/
+/dist/
+.coverage
+/htmlcov/
+.mypy_cache/
+.idea/
+.vscode/
+.DS_Store
+Thumbs.db
+.ipynb_checkpoints/
+
+# Local credentials and private source copies
+.env
+.env.*
+private/
+[Dd]eney5*
+[Dd]eney_5*
+[Dd]eney 5*
+veriler/
+# Legacy files copied loose from the Deney 5 submission
+/experiment_model.json
+/experiment_200_runs.csv
+/raw_llm_plans.csv
+/plan_validation.csv
+/general_metrics.csv
+/repair_comparison.csv
+/ablation_results.csv
+
+# Generated experiment artifacts
+/results/*
+!/results/.gitkeep
+!/results/phase06_07/
+!/results/phase06_07/**
+/results/archive/

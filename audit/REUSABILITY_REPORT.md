@@ -1,0 +1,32 @@
+# Deney 5 reusability report
+
+Retain the experiment's domain vocabulary, requirement references, and reviewed fixtures. Rebuild the execution and measurement path before using Deney 5 performance values as a baseline for HadofaX Sentinel. The [audit](PROJECT_AUDIT.md) identifies which values can be traced to a real check, a simulation formula, or a literal.
+
+## Retain as requirements or fixtures
+
+| Component | Disposition | Condition for reuse |
+| --- | --- | --- |
+| F1–F17, A1–A14, R1–R10, P0–P4, S1–S8, E0–E14, T0–T6, AB0–AB5 | Retain the original identifiers and meanings for traceability. | Preserve the distinction between assignment rules and implementation assumptions. Version any agreed semantic changes. See [Requirements](REQUIREMENTS.md). |
+| `ACTIONS` and the action portion of `experiment_model.json` | Reuse the action labels, nominal costs/times, and basic precondition/add/delete data as a starting catalog. | Review A6/R1, A8/R3, A11/R9, A12 approval, and A14 containment with the architect. The current JSON has no parameters, entity scope, generic external events, or runtime policy representation. |
+| `SCENARIOS` and scenario data in JSON/workbook | Reuse the eight narrative cases and retain the submitted fact assignments as a legacy fixture version. | Document all assumptions. Keep the unresolved S3/S6 event semantics, S5 closure, S7 start, and S8 containment visible to fixture consumers. |
+| `RAW_PLANS`, `STRIPS_PLANS`, `HTN_PLANS`, `raw_llm_plans.csv`, and `plan_validation.csv` | Preserve the action sequences as archived fixtures. S8's undefined A15 supplies an unknown-tool example. | Label all three plan sets as predefined. Use the supplied validation results to reproduce legacy checker behavior under its assumptions. Review expected verdicts and codes before using them as acceptance tests for new behavior. |
+| `predicate_true` and `validate_plan` | Preserve the simple membership and add/delete projection as a reference for deterministic STRIPS checks. | Adapt the reasoning only where it fits the agreed state model. The original checker combines policy, fixture-driven world updates, and scenario-specific diagnostics and has import-time dependencies on an output run. |
+| `injected_faults` and seed `20260807` | Preserve the scenario fault labels and S8 sample sequences as reproducible input fixtures. | Correlate each retained injection with a simulated event or attempted action. The original record of a sampled action is evidence of a label, with no assurance that a simulated call occurred. |
+| Metric equations and notebook PGS recomputation | Reuse the assignment equations and the notebook's independent arithmetic check as references. | Confirm rounding, denominators, decision thresholds, time and cost units, and run-level aggregation in [open issues](KNOWN_ISSUES.md#open-specification-decisions). Use runtime observations as the basis for inputs. |
+| `general_metrics.csv`, `experiment_200_runs.csv`, `repair_comparison.csv`, and `ablation_results.csv` | Keep as archived audit evidence and compatibility samples for result readers. | Mark configuration outcomes and repair measurements as generated estimates and AB0–AB5 rows as literals. Avoid using those values as targets for the rebuilt framework's performance. |
+| Notebook, workbook, and completed report | Reuse table layout, evidence categories, and documented assumptions when useful. | Rebuild the notebook's entry point and result views from trace-backed exports. Keep the original report and ZIP private. Review metadata and publication rights for any derivative of the source documents. |
+
+## Rebuild components
+
+| Component | Behavior needed in the rebuild | Evidence that would support comparison |
+| --- | --- | --- |
+| Plan acquisition | Accept preserved instructor fixtures and record provenance for generated or imported raw plans. Preserve plan steps with arguments and expected effects. | Raw plan artifact, scenario and configuration ID, and generation or fixture metadata tied to each result. |
+| STRIPS and HTN planning | Generate action sequences from the approved state/action model and the approved task/method definitions. Handle unsatisfiable cases explicitly. | Generated plan identifiers, acceptance by validation, and comparable evidence when generation fails. |
+| Validation and safety policy | Validate tool and parameter data, preconditions, ordering, policy gates, state transitions, goal contribution, and goal attainment under explicit observation semantics. | Structured diagnostics with action index and relevant facts or parameters. Record approval and authorization decisions distinctly. |
+| Simulation and execution monitoring | Use simulated actions and scheduled events with known tool outcomes. Apply effects and verify observed versus intended changes. Measure state, attempted calls, costs, and simulated timing. | Per-attempt outcome and state evidence, a record of which injected faults were encountered, and a final state supporting the completion decision. |
+| Full replanning | Generate and validate a replacement plan from the execution state after a detected failure. | Original plan, failure and current-state snapshot, replacement, validation result, and subsequent execution evidence. |
+| SD-YPO local repair | Determine which steps are affected, regenerate the approved scope, preserve unaffected steps according to the agreed policy, and validate the resulting plan. Escalate where required. | Before/after plans, affected-step evidence, validation outcome, approval or escalation record, execution results, and measured repair footprint. |
+| Experiment harness and ablation | Run the declared configuration settings with comparable conditions and traceable randomness. Compute metrics and AB outputs from harness records. | Configuration and seed manifests, actual per-case traces, and a documented calculation from those records to every reported value. |
+| Packaging and reporting | Provide portable inputs and output locations, explicit dependencies, and a repeatable path from execution data to tables and figures. | Fresh-environment replay with reproducible exports and a clean separation between new runs and archived legacy evidence. |
+
+Scenario observations, containment, approval, repair boundaries, and evaluation semantics are still open. This report proposes dispositions for Phase 00. It records no implementation, experiment redesign, or publication decision.

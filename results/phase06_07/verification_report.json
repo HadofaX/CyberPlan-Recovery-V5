@@ -1,0 +1,32 @@
+{
+  "checks": [
+    "manifest IDs and counts match trace files",
+    "raw plan SHA-256 values match archived fixtures",
+    "trace sequences and simulated timelines are valid",
+    "attempt costs equal resolved-attempt evidence",
+    "recovery computation equals recorded decisions",
+    "repair-scope edit distances reproduce",
+    "P0/P3/P4 paired raw-plan provenance matches",
+    "all primary metrics and denominators reproduce",
+    "required CSV row counts match the protocol"
+  ],
+  "grid_counts": {
+    "ablation": 240,
+    "comparison": 20,
+    "primary": 200
+  },
+  "manifest_protocol": "sentinel.experiment.v1",
+  "metric_records_recomputed": 50,
+  "schema_version": 1,
+  "seed": 20260807,
+  "table_row_counts": {
+    "ablation_results.csv": 6,
+    "diagnostic_results.csv": 3000,
+    "experiment_runs.csv": 200,
+    "general_metrics.csv": 50,
+    "repair_comparison.csv": 100,
+    "scenario_results.csv": 40
+  },
+  "trace_count": 460,
+  "verified": true
+}
